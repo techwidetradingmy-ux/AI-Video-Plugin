@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "tools": [
+      {
+        "type": "mcp",
+        "value": "dev-74c11cb8e6cc8191b0700fdc4d535547",
+        "description": "Existing AI Scene Studio service: read one Shopee product link, process multiple Shopee links in order, or analyze Product, Avatar and Banner originals. Continue with the same confirmations and storyboard delivery.",
+        "transport": "streamable_http",
+        "url": "https://myvi-scene-chat-v1-1104.hongkiattechwide.chatgpt.site/mcp"
+      }
+    ]
+  }
+}

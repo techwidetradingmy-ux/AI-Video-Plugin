@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "AI Scene Studio",
+    "longDescription": "Turn a Shopee Malaysia product link or your Product, Avatar / presenter and Banner images into a Myvi sales concept with ready-to-copy prompts and an editable storyboard.\n\nPaste one Shopee product link, or upload the three images. Review Product Analysis and Video Settings, then receive Image and Video Prompts, an editable four-CUT storyboard, and matching downloadable HTML and PNG. Myvi preserves recognizable branding and presenter appearance, and you can annotate individual CUTs for revision.",
+    "shortDescription": "Turn a Shopee Malaysia product link or your Product, Avatar / presenter and Banner images into a Myvi sales concept with ready-to-copy prompts and an editable storyboard.\n\nPaste one Shopee product link, or upload the three images. Review Product Analysis and Video Settings, then receive Image and Video Prompts, an editable four-CUT storyboard, and matching downloadable HTML and PNG. Myvi preserves recognizable branding and presenter appearance, and you can annotate individual CUTs for revision.",
+    "websiteURL": "https://myvi-scene-chat-v1-1104.hongkiattechwide.chatgpt.site"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "skills/myvi-scene-chat/SKILL.md"
+    }
+  },
+  "name": "dev-74c11cb8e6cc8191b0700fdc4d535547",
+  "version": "1.0.107",
+  "description": "Turn a Shopee Malaysia product link or your Product, Avatar / presenter and Banner images into a Myvi sales concept with ready-to-copy prompts and an editable storyboard.\n\nPaste one Shopee product link, or upload the three images. Review Product Analysis and Video Settings, then receive Image and Video Prompts, an editable four-CUT storyboard, and matching downloadable HTML and PNG. Myvi preserves recognizable branding and presenter appearance, and you can annotate individual CUTs for revision.",
+  "author": {
+    "name": "App developer"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
